@@ -1,103 +1,103 @@
-// Glosario – Actividad de Investigación (TypeScript)
-// 1. string
+// // Glosario – Actividad de Investigación (TypeScript)
+// // 1. string
 
-// Definición:
-// Tipo de dato que representa texto.
+// // Definición:
+// // Tipo de dato que representa texto.
 
-// Ejemplo:
+// // Ejemplo:
 
-let productName: string = "Laptop";
+// let productName: string = "Laptop";
 
-// 2. number
+// // 2. number
 
-// Definición:
-// Tipo numérico para valores enteros o decimales.
+// // Definición:
+// // Tipo numérico para valores enteros o decimales.
 
-// Ejemplo:
+// // Ejemplo:
 
-let productPrice: number = 1500;
+// let productPrice: number = 1500;
 
-// 3. Union Type
+// // 3. Union Type
 
-// Definición:
-// Permite que una variable acepte más de un tipo definido.
+// // Definición:
+// // Permite que una variable acepte más de un tipo definido.
 
-// Ejemplo:
+// // Ejemplo:
 
-let productId: string | number;
+// let productId: string | number;
 
-productId = "A-203";
-productId = 1022;
+// productId = "A-203";
+// productId = 1022;
 
-// 4. Interface
+// // 4. Interface
 
-// Definición:
-// Estructura que define la forma exacta que debe tener un objeto (propiedades y tipos).
+// // Definición:
+// // Estructura que define la forma exacta que debe tener un objeto (propiedades y tipos).
 
-// Ejemplo:
+// // Ejemplo:
 
-interface Product {
-  name: string;
-  price: number;
-}
+// interface Product {
+//   name: string;
+//   price: number;
+// }
 
-let myProduct: Product = {
-  name: "Mouse",
-  price: 25
-};
+// let myProduct: Product = {
+//   name: "Mouse",
+//   price: 25
+// };
 
-// 5. Función Tipada
+// // 5. Función Tipada
 
-// Definición:
-// Función donde se especifican los tipos de los parámetros y el tipo del valor retornado.
+// // Definición:
+// // Función donde se especifican los tipos de los parámetros y el tipo del valor retornado.
 
-// Ejemplo:
+// // Ejemplo:
 
-function updateStock(currentStock: number, quantityChange: number): number {
-  return currentStock + quantityChange;
-}
+// function updateStock(currentStock: number, quantityChange: number): number {
+//   return currentStock + quantityChange;
+// }
 
-// 6. Tipo de Retorno void
+// // 6. Tipo de Retorno void
 
-// Definición:
-// Indica que una función no devuelve ningún valor.
+// // Definición:
+// // Indica que una función no devuelve ningún valor.
 
-// Ejemplo:
+// // Ejemplo:
 
-function printMessage(msg: string): void {
-  console.log(msg);
-}
+// function printMessage(msg: string): void {
+//   console.log(msg);
+// }
 
-// 7. Tipo Literal
+// // 7. Tipo Literal
 
-// Definición:
-// Tipo que restringe una variable a un conjunto de valores exactos.
+// // Definición:
+// // Tipo que restringe una variable a un conjunto de valores exactos.
 
-// Ejemplo:
+// // Ejemplo:
 
-let orderStatus: "pending" | "shipped" | "delivered";
-orderStatus = "pending";
+// let orderStatus: "pending" | "shipped" | "delivered";
+// orderStatus = "pending";
 
-// 8. Enum
+// // 8. Enum
 
-// Definición:
-// Colección de constantes con nombre para representar valores relacionados.
+// // Definición:
+// // Colección de constantes con nombre para representar valores relacionados.
 
-// Ejemplo:
+// // Ejemplo:
 
-enum LogLevel {
-  Info = "Info",
-  Warning = "Warning",
-  Error = "Error"
-}
+// enum LogLevel {
+//   Info = "Info",
+//   Warning = "Warning",
+//   Error = "Error"
+// }
 
-// 9. Función con Enum
+// // 9. Función con Enum
 
-// Definición:
-// Función que recibe un enum como parámetro para asegurar que solo se usen valores válidos.
+// // Definición:
+// // Función que recibe un enum como parámetro para asegurar que solo se usen valores válidos.
 
-// Ejemplo:
+// // Ejemplo:
 
-function logMessage(level: LogLevel, message: string): void {
-  console.log(`[${level}] ${message}`);
-}
+// function logMessage(level: LogLevel, message: string): void {
+//   console.log(`[${level}] ${message}`);
+// }
